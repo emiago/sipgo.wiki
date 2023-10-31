@@ -142,6 +142,6 @@ func TestCallBothParties(t *testing.T) {
 }
 ```
 
-## Playing sound or passing any RTP packet
+## Playing sound or writing custom RTP packet
 
 #### To be continued..
