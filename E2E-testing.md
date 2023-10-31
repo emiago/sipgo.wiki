@@ -1,0 +1,1 @@
+Easy running E2E testing
