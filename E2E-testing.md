@@ -9,8 +9,6 @@ Using **GO** language and GO test framework with sipgo library makes this easier
 
 Lets go!
 
-NOTE: It is still experiment and API may change
-
 ## E2E testing calls
 
 [sipgox](https://github.com/emiago/sipgox) is currently here to help 
