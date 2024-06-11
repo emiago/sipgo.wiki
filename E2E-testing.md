@@ -140,6 +140,9 @@ func TestCallBothParties(t *testing.T) {
 }
 ```
 
-## Playing sound or writing custom RTP packet
+## Media
+
+if you are interested with dealing media more, then checkout [media package](https://github.com/emiago/media) for more. 
+Some example of building echo client/server you have on `sipgox`
 
 #### To be continued..
